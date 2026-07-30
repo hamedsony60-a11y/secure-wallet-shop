@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محصولات | سکیور والت</title>
+  <meta name="description" content="لیست کامل کیف پول‌های سخت‌افزاری — لجر، تریزور و سایر برندها" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-right">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🔒</span>
+          <span>سکیور والت</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html">خانه</a>
+          <a href="products.html" class="active">محصولات</a>
+          <a href="collections.html">مجموعه‌ها</a>
+          <a href="contact.html">تماس</a>
+        </nav>
+      </div>
+      <div class="header-left">
+        <div class="search-wrap">
+          <div class="search-input-box">
+            <input type="text" class="search-input" placeholder="جستجو..." onkeydown="handleHeaderSearch(event)" />
+          </div>
+          <button class="icon-btn" onclick="toggleSearch()" aria-label="جستجو">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+        </div>
+        <button class="icon-btn" onclick="openCart()" aria-label="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle icon-btn" onclick="toggleMobileMenu()" aria-label="منو">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav">
+    <a href="index.html">خانه</a>
+    <a href="products.html" class="active">محصولات</a>
+    <a href="collections.html">مجموعه‌ها</a>
+    <a href="contact.html">تماس</a>
+  </nav>
+
+  <main class="main">
+    <h1 class="page-title">محصولات</h1>
+    <p class="page-subtitle">تمامی کیف پول‌های سخت‌افزاری موجود در فروشگاه</p>
+
+    <div class="filters-bar">
+      <button class="filter-btn active" data-filter="all" onclick="setFilter('all')">همه محصولات</button>
+      <button class="filter-btn" data-filter="ledger" onclick="setFilter('ledger')">لجر</button>
+      <button class="filter-btn" data-filter="trezor" onclick="setFilter('trezor')">تریزور</button>
+      <button class="filter-btn" data-filter="other" onclick="setFilter('other')">سایر برندها</button>
+      <div class="live-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" placeholder="جستجوی زنده..." />
+      </div>
+    </div>
+
+    <div class="products-grid" id="products-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🔒</span>
+          <span>سکیور والت</span>
+        </a>
+        <p>فروشگاه تخصصی کیف پول سخت‌افزاری ارز دیجیتال. اصالت کالا و گارانتی معتبر.</p>
+      </div>
+      <div>
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="collections.html">مجموعه‌ها</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>پشتیبانی</h4>
+        <ul>
+          <li><a href="contact.html">سوالات متداول</a></li>
+          <li><a href="contact.html">راهنمای خرید</a></li>
+          <li><a href="contact.html">شرایط گارانتی</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © ۱۴۰۴ سکیور والت — تمامی حقوق محفوظ است
+    </div>
+  </footer>
+
+  <div class="cart-overlay" onclick="closeCart()"></div>
+  <aside class="cart-drawer">
+    <div class="cart-header">
+      <h3>سبد خرید</h3>
+      <button class="cart-close" onclick="closeCart()" aria-label="بستن">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="cart-summary">
+      <div class="cart-total-row">
+        <span class="cart-total-label">جمع کل</span>
+        <span class="cart-total-price">۰ تومان</span>
+      </div>
+      <button class="btn btn-primary cart-checkout" onclick="handleCheckout()">پرداخت</button>
+    </div>
+    <div class="cart-items"></div>
+  </aside>
+
+  <div class="modal-overlay"></div>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
