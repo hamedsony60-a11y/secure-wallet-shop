@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تماس با ما | سکیور والت</title>
+  <meta name="description" content="ارتباط با پشتیبانی سکیور والت — سوالات، راهنمایی و مشاوره خرید" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-right">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🔒</span>
+          <span>سکیور والت</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html">خانه</a>
+          <a href="products.html">محصولات</a>
+          <a href="collections.html">مجموعه‌ها</a>
+          <a href="contact.html" class="active">تماس</a>
+        </nav>
+      </div>
+      <div class="header-left">
+        <div class="search-wrap">
+          <div class="search-input-box">
+            <input type="text" class="search-input" placeholder="جستجو..." onkeydown="handleHeaderSearch(event)" />
+          </div>
+          <button class="icon-btn" onclick="toggleSearch()" aria-label="جستجو">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+        </div>
+        <button class="icon-btn" onclick="openCart()" aria-label="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle icon-btn" onclick="toggleMobileMenu()" aria-label="منو">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav">
+    <a href="index.html">خانه</a>
+    <a href="products.html">محصولات</a>
+    <a href="collections.html">مجموعه‌ها</a>
+    <a href="contact.html" class="active">تماس</a>
+  </nav>
+
+  <main class="main">
+    <h1 class="page-title">تماس با ما</h1>
+    <p class="page-subtitle">سوالی دارید؟ ما آماده پاسخگویی هستیم</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>اطلاعات تماس</h2>
+        <p>از طریق راه‌های زیر با تیم پشتیبانی در ارتباط باشید. پاسخگویی در ساعات کاری انجام می‌شود.</p>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <h4>تلفن پشتیبانی</h4>
+            <p>۰۲۱-۹۱۰۰۰۰۰۰</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <h4>ایمیل</h4>
+            <p>support@securewallet.example</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h4>آدرس</h4>
+            <p>تهران، خیابان نمونه، پلاک ۱۲۳</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h4>ساعات کاری</h4>
+            <p>شنبه تا پنج‌شنبه — ۹ صبح تا ۶ عصر</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h2>ارسال پیام</h2>
+        <form onsubmit="handleContactSubmit(event)">
+          <div class="form-group">
+            <label for="name">نام و نام خانوادگی</label>
+            <input type="text" id="name" name="name" required placeholder="نام خود را وارد کنید" />
+          </div>
+          <div class="form-group">
+            <label for="email">ایمیل</label>
+            <input type="email" id="email" name="email" required placeholder="email@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="subject">موضوع</label>
+            <input type="text" id="subject" name="subject" required placeholder="موضوع پیام" />
+          </div>
+          <div class="form-group">
+            <label for="message">پیام</label>
+            <textarea id="message" name="message" required placeholder="متن پیام خود را بنویسید..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">ارسال پیام</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🔒</span>
+          <span>سکیور والت</span>
+        </a>
+        <p>فروشگاه تخصصی کیف پول سخت‌افزاری ارز دیجیتال. اصالت کالا و گارانتی معتبر.</p>
+      </div>
+      <div>
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="collections.html">مجموعه‌ها</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>پشتیبانی</h4>
+        <ul>
+          <li><a href="contact.html">سوالات متداول</a></li>
+          <li><a href="contact.html">راهنمای خرید</a></li>
+          <li><a href="contact.html">شرایط گارانتی</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © ۱۴۰۴ سکیور والت — تمامی حقوق محفوظ است
+    </div>
+  </footer>
+
+  <div class="cart-overlay" onclick="closeCart()"></div>
+  <aside class="cart-drawer">
+    <div class="cart-header">
+      <h3>سبد خرید</h3>
+      <button class="cart-close" onclick="closeCart()" aria-label="بستن">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="cart-summary">
+      <div class="cart-total-row">
+        <span class="cart-total-label">جمع کل</span>
+        <span class="cart-total-price">۰ تومان</span>
+      </div>
+      <button class="btn btn-primary cart-checkout" onclick="handleCheckout()">پرداخت</button>
+    </div>
+    <div class="cart-items"></div>
+  </aside>
+
+  <div class="modal-overlay"></div>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
